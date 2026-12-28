@@ -42,12 +42,6 @@ body {
     letter-spacing: 3px;
 }
 
-.subtitle {
-    font-size: 1.5rem;
-    opacity: 0.9;
-    font-weight: 300;
-}
-
 .content {
     padding: 60px 40px;
 }
@@ -63,6 +57,7 @@ body {
     margin-bottom: 20px;
 }
 
+.subtitle,
 .about p {
     font-size: 1.1rem;
     line-height: 1.8;
@@ -210,10 +205,6 @@ body {
 
     .name-title {
         font-size: 3rem;
-    }
-
-    .subtitle {
-        font-size: 1.2rem;
     }
 
     .content {
