@@ -6,7 +6,7 @@ Moja prosta strona portfolio dostępna na GitHub Pages.
 
 - ✨ Nowoczesny design z animacjami
 - 📱 Responsywny layout
-- 🎨 Piękne kolory i gradiencie
+- 🎨 kolory i gradiencie
 - ⚡ Szybka i lekka strona
 
 ## 🚀 Jak to działa?
